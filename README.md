@@ -1,4 +1,4 @@
-# 👋 Hola, soy Silvana Molano
+# Hola, soy Silvana Molano
 
 Estudiante de **Ciencia de Datos** en la Pontificia Universidad Javeriana, enfocada en construir una base sólida en programación, análisis de datos, estructuras de datos y modelos de Machine Learning. Actualmente fortaleciendo mis habilidades en Python, C++, Java, SQL y herramientas de análisis para desarrollar proyectos cada vez más completos, limpios y aplicables a problemas reales.
 
@@ -6,7 +6,7 @@ Mi objetivo es crecer como profesional en el área de datos, combinando pensamie
 
 ---
 
-## 🧠 Áreas de interés
+## Áreas de interés
 
 - Ciencia de Datos
 - Análisis y procesamiento de datos
@@ -18,7 +18,7 @@ Mi objetivo es crecer como profesional en el área de datos, combinando pensamie
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+##  Tecnologías y herramientas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -31,7 +31,7 @@ Mi objetivo es crecer como profesional en el área de datos, combinando pensamie
 
 ---
 
-## 📌 Proyectos destacados
+##  Proyectos destacados
 
 ### 🎬 [Sistema de gestión de cine en C++](https://github.com/silvanamolano17-del/cinema-management-cpp.)
 Sistema de gestión de películas y series con persistencia de archivos, desarrollado en C++.
